@@ -122,7 +122,7 @@ ml-data-pipeline/
 
 ```bash
 # Clone repository
-git clone https://github.com/YOUR_USERNAME/ml-data-pipeline.git
+git clone https://github.com/Pragya0721/ml-data-pipeline.git
 cd ml-data-pipeline
 
 # Create virtual environment
@@ -400,4 +400,4 @@ MIT License - Feel free to use for educational and commercial purposes
 ## Contact
 
 Pragya Sharma - pragyasharma0721@gmail.com
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/Pragya0721
